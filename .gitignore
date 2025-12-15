@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+.pytest_cache/
+*.pyc
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# MacOS
+.DS_Store
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+
+#virtual environment
+.env
+
+# local db
+local.db
+dev.db
+
+# log files
+*.log
+
+# WebSocket storage files 
+/storage/*
